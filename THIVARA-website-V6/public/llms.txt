@@ -1,0 +1,17 @@
+# THIVARA Solutions
+
+> THIVARA Solutions builds websites, AI tools and smart systems, and provides IT support, PC building, networking and IoT/embedded services for shops, colleges and startups in Tamil Nadu, India. Tagline: Intelligence. Innovation. Impact.
+
+## Services
+- Web development: business and portfolio websites, online stores, full-stack apps, redesign, upkeep, deployment
+- AI solutions: chatbots and virtual assistants, AI integration, workflow automation
+- IT support and PC building: custom PCs, laptop/desktop repair, Windows setup, doorstep and remote support
+- Networking: LAN, structured cabling, routers, switches, Wi-Fi troubleshooting
+- IoT and embedded: ESP32 projects, sensors, smart monitoring and automation
+
+## Contact
+- Website: https://thivarasolutions.in/
+- WhatsApp: +91 94459 82865
+- Phone: +91 93843 47879
+- Email: thivarasolutions@gmail.com
+- Instagram: https://www.instagram.com/thivarasolutions
